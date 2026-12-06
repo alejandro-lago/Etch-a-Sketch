@@ -11,23 +11,6 @@ This is a small project to practice JavaScript and DOM manipulation.
 - Reset the canvas and pick a new size
 - No dependencies, frameworks, or build step
 
-## How to Run
-
-Clone the repository and open `index.html` in your browser:
-
-```bash
-git clone git@github.com:alejandro-lago/Etch-a-Sketch.git
-cd Etch-a-Sketch
-```
-
-You can also serve it locally with any static file server, for example:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then visit <http://localhost:8000>.
-
 ## Project Structure
 
 ```
